@@ -100,6 +100,11 @@
           "label": "Virgil the Poet",
           "longfellow": "A poet was I, and I sang that just\nSon of Anchises, who came forth from Troy,\nAfter that Ilion the superb was burned.",
           "chinese": "我是诗人，曾歌唱 Anchises 那位正直的儿子，\n他从特洛伊出来，\n在骄傲的 Ilion 被焚之后。"
+        },
+        {
+          "label": "Virgil Questions Dante",
+          "longfellow": "But thou, why goest thou back to such annoyance?\nWhy climb'st thou not the Mount Delectable,\nWhich is the source and cause of every joy?",
+          "chinese": "可是你，为什么要退回这样的苦难里？\n为什么不攀上那座令人喜悦的山，\n那是一切欢乐的源头和原因？"
         }
       ],
       "designNotes": [
