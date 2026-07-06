@@ -135,7 +135,7 @@ function bindTabs() {
 }
 
 async function init() {
-  const response = await fetch("./content/episodes.json");
+  const response = await fetch("./content/episodes.json?v=20260706-2", { cache: "no-store" });
   const data = await response.json();
   state.episodes = data.episodes;
   state.activeId = localStorage.getItem("dream-novel-active") || state.episodes[0].id;
