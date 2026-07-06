@@ -1,0 +1,182 @@
+{
+  "project": "Dante Dream Novel",
+  "principle": "A first-person strange journey adaptation of Dante, canto by canto, built from public-domain source material.",
+  "episodes": [
+    {
+      "id": "inferno-1",
+      "canticle": "Inferno",
+      "canto": "Canto I",
+      "title": "我在黑暗森林醒来",
+      "deck": "我后来反复想起那片森林。不是因为树，也不是因为夜色，而是因为我在里面第一次明白：一个人可以活着，却已经走失很久。",
+      "image": {
+        "file": "Botticelli_ChartOfDantesHell.jpg",
+        "alt": "Botticelli map of Dante's Inferno"
+      },
+      "novel": [
+        "我醒来的时候，四周全是树。",
+        "那不是普通的树林。普通树林里有风，有鸟，有路，哪怕路很窄，也总能看出一点人走过的痕迹。那片林子没有。树干像从地下伸出来的黑骨头，枝叶纠结在头顶，把天遮得只剩几块灰色。我站在里面，忽然发现自己不知道从哪里来，也不知道该往哪里去。",
+        "最奇怪的是，我并不记得自己怎样走进去的。像是某一刻我还在清醒地生活，下一刻就被一种沉重的睡意拖走，再睁眼时，真正的道路已经丢了。",
+        "我不是小孩子，也不是没有见过危险的人。可那片森林给我的恐惧很特别。它不是有东西扑过来的恐惧，而是你突然发现，自己这许多年其实一直在偏离。你还在走路，还在说话，还在做每天该做的事，但那条直路已经不在脚下。",
+        "我向前摸索，直到看见一座山。",
+        "山在远处，肩膀上已经落着晨光。那光使我心里稍微定了一点。我想，只要爬上去，就能离开这片阴影。人有时候就是这样，只要看见高处有光，就会相信事情还没有完。",
+        "我开始往上走。",
+        "可刚到坡脚，一只豹挡在前面。它轻得像影子，皮毛上全是斑点，在我面前来回移动，既不扑上来，也不让开。它的可怕不在力量，而在灵巧。它像一种漂亮的诱惑，明明挡住了你的路，却让你一时不觉得它是敌人。",
+        "我换了方向。",
+        "这时一头狮子出现了。它抬着头，饿得像要把空气也吞掉。我看见它的时候，连周围的光都仿佛退了一步。那不是森林里的动物，那是一种正面压过来的权力，逼你承认自己很小。",
+        "我又退。",
+        "最后出现的是一只母狼。它瘦，瘦得几乎只剩欲望。可她身上装着的饥饿，比狮子的饥饿更深。她不是要吃我一次，她像是要把人一生里所有的满足都吃空。我看着她，刚才从晨光里生出的希望一下子灭了。",
+        "我被逼回谷底。",
+        "就在这时，我看见一个人影。",
+        "他像从长久的沉默里走出来，声音有些哑，脸上没有惊慌。他站在那里，不像救星，也不像鬼。他更像一个已经知道这片地方规则的人。",
+        "我对他说：救救我。不管你是活人，还是死者。",
+        "他回答我，说他已经不是活人。他说自己曾经在 Rome 的时代生活，写过 Troy 之后那个人的故事。他没有急着介绍自己，也没有安慰我。他只是看着那只狼，告诉我：你不能从这里硬走过去。",
+        "我问他，那我该怎么办。",
+        "他说，必须走另一条路。那条路会先向下，穿过那些已经没有希望的人；然后再向上，经过那些仍在痛苦中改变的人。最后，如果我配得上，会有另一个灵魂来带我去更高的地方。",
+        "我当时还不明白他的话。但我知道，如果继续留在这里，我会被那只狼一点一点逼回更深的黑暗。",
+        "于是我跟着 Virgil 走了。",
+        "我不知道前面是 Hell。我只知道，从那一刻开始，我再也不能假装自己没有迷路。"
+      ],
+      "cast": [
+        {
+          "name": "Dante",
+          "rank": "core",
+          "description": "这里的 Dante 不是课本里的诗人，而是一个清醒过来的人。他发现自己还活着，却已经偏离了真正的道路。所有地狱、炼狱和天堂的见闻，都从这个承认开始。"
+        },
+        {
+          "name": "Virgil",
+          "rank": "core",
+          "description": "他出现得很安静，像一个从旧世界走来的向导。他不负责安慰 Dante，只负责指出事实：通往高处的路已经被挡住，必须先向下走。他代表人的理性、诗、古典智慧，也代表理性最终到不了的天堂。",
+          "link": "https://en.wikipedia.org/wiki/Virgil"
+        },
+        {
+          "name": "The she-wolf",
+          "rank": "major symbol",
+          "description": "那只母狼不是普通野兽。她瘦，却装满饥饿，像一种永远无法满足的欲望。她把 Dante 从山路上逼回去，因为有些东西不是靠意志硬闯就能战胜。",
+          "link": "https://en.wikipedia.org/wiki/Divine_Comedy#Inferno"
+        },
+        {
+          "name": "The leopard",
+          "rank": "minor symbol",
+          "description": "豹（挡住上山路的第一只兽，常被解释为欺诈、诱惑或较轻快的罪）。",
+          "link": "https://en.wikipedia.org/wiki/Inferno_(Dante)"
+        },
+        {
+          "name": "The lion",
+          "rank": "minor symbol",
+          "description": "狮子（第二只兽，常被解释为暴力、骄傲或压迫性的权力）。",
+          "link": "https://en.wikipedia.org/wiki/Inferno_(Dante)"
+        }
+      ],
+      "sourceExcerpt": "Midway upon the journey of our life\n    I found myself within a forest dark,\n    For the straightforward pathway had been lost.\n\nAh me! how hard a thing it is to say\n    What was this forest savage, rough, and stern,\n    Which in the very thought renews the fear.",
+      "designNotes": [
+        "主线使用第一人称奇异见闻，不写成文学课讲义。",
+        "人物名保留 Dante、Virgil、Beatrice 等原名；首次需要时再补中文常见译名。",
+        "重要人物写成 Dante 真实见过的人；不重要人物只做括号说明和外链。",
+        "神学解释放进人物和设定层，不打断小说正文。",
+        "每一歌必须有一个梦的核心画面：本歌是黑暗森林、山、三只兽、沉默中出现的 Virgil。"
+      ]
+    },
+    {
+      "id": "inferno-2",
+      "canticle": "Inferno",
+      "canto": "Canto II",
+      "title": "黄昏里，我开始害怕",
+      "deck": "真正让我停下来的，不是森林，也不是那只狼，而是忽然想到：也许这条路本来就不该由我来走。",
+      "image": {
+        "file": "Gustave Doré - Dante Alighieri - Inferno - Plate 7 (Beatrice).jpg",
+        "alt": "Gustave Doré illustration of Beatrice sending Virgil"
+      },
+      "novel": [
+        "白天正在离开。",
+        "林子外面的空气慢慢变成棕色，像被旧血和尘土揉在一起。那些白日里奔走的生灵开始回到自己的洞穴、巢、阴影里。它们至少知道夜晚该去哪里。只有我，还站在荒坡上，准备把自己交给一条没有人活着走过的路。",
+        "刚才跟随 Virgil 的冲动退下去以后，恐惧就回来了。",
+        "它不是三只兽带来的那种恐惧。那种恐惧在身体里，叫人逃。现在这种恐惧在心里，叫人停下来。它开始用很像理智的声音说话：你凭什么去？谁允许你去？你是什么人，竟然要穿过死者的国度？",
+        "我叫住 Virgil。",
+        "我说，老师，在你把我带进那条艰难的路以前，请先看看我有没有这个分量。你说过，Aeneas 还活着的时候曾经下到另一个世界，因为未来的 Rome 需要他听见那些事。后来 Paul 也曾被带到天上，因为信仰需要一个见证。",
+        "我停了一下，听见自己声音变小。",
+        "可我不是 Aeneas，也不是 Paul。没有城邦靠我建立，也没有教会等我带回什么光。我甚至不敢说自己是个好人。我怕这一次前进，不过是一次不该有的狂妄。",
+        "Virgil 看着我。",
+        "他的脸在黄昏里更像一块从古代留下来的石头。那不是生气，也不是失望，而是一种很冷静的辨认。他像看见我身上有一根绳子正在往后拉，于是伸手指出那根绳子叫什么。",
+        "他说，你的灵魂被怯懦碰到了。",
+        "我没有反驳。因为他一说出来，我就知道那是真的。人有时会把怯懦装扮成谨慎，把撤退说成谦卑，把不敢承担说成不配承担。那些话听起来很干净，甚至很有道理，可它们的结果只有一个：把人带回原来的黑暗。",
+        "Virgil 说，为了让你明白我为什么来，我要告诉你一个你还不知道的故事。",
+        "他说，在那没有希望也没有刑罚的地方，他和许多古代灵魂一起停留。那里没有火，也没有尖叫，只有一种永远悬着的缺席。就在那时，有一位女子来到他面前。",
+        "她的眼睛比星更亮，声音却很低。她没有用命令的姿态说话，但她一开口，Virgil 就愿意被她命令。",
+        "她说：Mantua 的高贵灵魂啊，世上仍有人记得你的名字。我有一个朋友，他不是命运的朋友。他在荒坡上被拦住，已经因为恐惧转回去。我怕我来得太晚，他会彻底迷失。请你去，用你的语言和你能给出的帮助，把他救出来。",
+        "Virgil 问她是谁。",
+        "她说，我是 Beatrice。是爱让我离开我愿意返回的地方，也是爱迫使我开口。",
+        "我听到这个名字时，四周的黄昏忽然变得不稳定。",
+        "Beatrice。这个名字不是一个普通的人名。它像从我年轻时的某个房间里传来，带着光，带着一种我曾经相信过却后来不敢再看的洁净。我以为她已经远离我，远到只能成为记忆。可现在 Virgil 说，她知道我在这里。",
+        "Virgil 继续说。他问 Beatrice，为什么她不害怕走到这样低的地方。",
+        "Beatrice 回答，真正该怕的，是那些能伤害人的东西。这里的悲惨和火焰伤不到她。因为有一位温柔的 Lady 在天上为你动了怜悯，又请 Lucia 去找她。Lucia 来到她和 ancient Rachel 同坐的地方，说：那个曾经因你离开庸常的人，现在需要你。",
+        "我没有完全懂这些名字之间的距离。Mary，Lucia，Rachel，Beatrice。它们像从很高的地方一级一级落下来的光，直到落到我所在的荒坡。可我懂得一件事：我不是自己想象中那样孤单地被丢在这里。",
+        "Virgil 说，Beatrice 说完这些话以后哭了。她把发亮的眼睛转过去，那眼泪使他更快地离开停滞之地，来到我面前，把我从那只挡路的野兽那里带走。",
+        "然后他问我：既然有三位受祝福的女子在天上的庭院里关心你，既然我已经答应带你出去，你还在等什么？为什么把这种低下的畏缩安在心里？",
+        "我低下头。",
+        "刚才合上的东西，在我里面慢慢打开了。像夜里被寒气压弯的小花，太阳一照，又抬起茎来。我并没有因此变成英雄。我仍然害怕。但那种恐惧不再能替我决定方向。",
+        "我对 Virgil 说，是她怜悯我，是你这么快服从了她真实的话。现在你的话已经把我的心重新放回那场冒险里。走吧。我们只有一个意愿。",
+        "我称他为 Leader，Lord，Master。",
+        "他说不多，只转身向前。",
+        "我跟上去。",
+        "于是，在黄昏完全落下以前，我走进了那条深而野的路。"
+      ],
+      "cast": [
+        {
+          "name": "Dante",
+          "rank": "core",
+          "description": "这一歌里的 Dante 不是已经准备好的朝圣者，而是刚迈步就怀疑自己资格的人。他的恐惧披着谦卑的外衣：我不是 Aeneas，也不是 Paul，所以我不该去。"
+        },
+        {
+          "name": "Virgil",
+          "rank": "core",
+          "description": "Virgil 在这里第一次显出严厉。他不只带路，也诊断 Dante 的退缩：那不是清醒，而是怯懦。他把 Beatrice 的托付讲出来，让 Dante 知道这趟旅程不是私人冲动。",
+          "link": "https://en.wikipedia.org/wiki/Virgil"
+        },
+        {
+          "name": "Beatrice",
+          "rank": "core",
+          "description": "Beatrice 还没有亲自出现在 Dante 面前，但她已经推动了整部旅程。她从更高处看见 Dante 的危险，亲自来到 Virgil 所在之处，请他下去救人。她不是回忆里的恋人，而是能使迷路者重新出发的爱。",
+          "link": "https://en.wikipedia.org/wiki/Beatrice_Portinari"
+        },
+        {
+          "name": "Lucia",
+          "rank": "major figure",
+          "description": "Lucia（圣露西亚，被 Beatrice 提到的天上中介之一，常象征照明、恩典或看见危险的能力）。",
+          "link": "https://en.wikipedia.org/wiki/Saint_Lucy"
+        },
+        {
+          "name": "The gentle Lady",
+          "rank": "major figure",
+          "description": "温柔的 Lady（通常理解为圣母 Mary，是最先因 Dante 的困境动了怜悯的一位）。",
+          "link": "https://en.wikipedia.org/wiki/Mary,_mother_of_Jesus"
+        },
+        {
+          "name": "Rachel",
+          "rank": "minor figure",
+          "description": "Rachel（Beatrice 被 Lucia 找到时同坐的古代女子，常被解读为沉思生活的象征）。",
+          "link": "https://en.wikipedia.org/wiki/Rachel"
+        },
+        {
+          "name": "Aeneas",
+          "rank": "minor reference",
+          "description": "Aeneas（Virgil 史诗《Aeneid》的主角，曾下到阴间；Dante 用他对照自己的不配）。",
+          "link": "https://en.wikipedia.org/wiki/Aeneas"
+        },
+        {
+          "name": "Paul",
+          "rank": "minor reference",
+          "description": "Paul（保罗；Dante 提到他曾被带到更高的异象中，用来说明自己不像那些有使命的见证人）。",
+          "link": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
+        }
+      ],
+      "sourceExcerpt": "Day was departing, and the embrowned air\nReleased the animals that are on earth\nFrom their fatigues; and I the only one",
+      "designNotes": [
+        "本歌不要急着进地狱；重点是出发前的心理回潮。",
+        "Dante 的退缩要写得像合理的自我怀疑，而不是单纯胆小。",
+        "Virgil 的叙述是一条从 Heaven 到荒坡的救援链：gentle Lady、Lucia、Beatrice、Virgil。",
+        "Beatrice 还不直接与 Dante 对话，只通过 Virgil 的转述发光。",
+        "本歌的梦核心画面是黄昏、合上的花、从高处逐级落下的救援之光，以及深而野的入口。"
+      ]
+    }
+  ]
+}

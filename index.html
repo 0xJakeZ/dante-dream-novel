@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dante Dream Novel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700;800&family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="episodes">
+        <div class="brand">
+          <span>D</span>
+          <div>
+            <h1>Dante Dream Novel</h1>
+            <p>一歌一歌，把神曲读成梦</p>
+          </div>
+        </div>
+        <nav id="episodeList"></nav>
+      </aside>
+
+      <main class="stage">
+        <section class="hero">
+          <div>
+            <p id="eyebrow"></p>
+            <h2 id="title"></h2>
+            <p id="deck"></p>
+          </div>
+          <img id="heroImage" alt="Botticelli illustration" />
+        </section>
+
+        <div class="tabs" role="tablist" aria-label="Reading view">
+          <button class="active" data-view="novel">小说</button>
+          <button data-view="cast">人物</button>
+          <button data-view="source">底本</button>
+          <button data-view="notes">设定</button>
+        </div>
+
+        <article id="content" class="content"></article>
+      </main>
+    </div>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
