@@ -61,10 +61,36 @@ function renderCast(episode) {
 
 function renderSource(episode) {
   elements.content.className = "content";
+  const compare = episode.translationCompare ? `
+    <div class="compare-list">
+      <h3 class="section-title">Longfellow / 中文试译对照</h3>
+      ${episode.translationCompare.map((item) => `
+        <section class="compare-block">
+          <h4>${item.label}</h4>
+          <div class="compare-grid">
+            <div>
+              <span>Longfellow</span>
+              <pre>${item.longfellow}</pre>
+            </div>
+            <div>
+              <span>中文试译</span>
+              <pre>${item.chinese}</pre>
+            </div>
+          </div>
+        </section>
+      `).join("")}
+    </div>
+  ` : `
+    <div class="compare-list">
+      <h3 class="section-title">Longfellow / 中文试译对照</h3>
+      <p class="source-hint">这组对照目前只放在第一歌。请在左侧选择 Inferno · Canto I。</p>
+    </div>
+  `;
   elements.content.innerHTML = `
     <section class="source">
       <p>Public-domain base text: Henry Wadsworth Longfellow. This view keeps the source nearby without making the main experience feel like a classroom edition.</p>
       <pre>${episode.sourceExcerpt}</pre>
+      ${compare}
     </section>
   `;
 }

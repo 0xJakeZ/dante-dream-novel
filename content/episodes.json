@@ -13,8 +13,8 @@
         "alt": "Botticelli map of Dante's Inferno"
       },
       "novel": [
-        "我醒来的时候，四周全是树。",
-        "那不是普通的树林。普通树林里有风，有鸟，有路，哪怕路很窄，也总能看出一点人走过的痕迹。那片林子没有。树干像从地下伸出来的黑骨头，枝叶纠结在头顶，把天遮得只剩几块灰色。我站在里面，忽然发现自己不知道从哪里来，也不知道该往哪里去。",
+        "在人生旅程的中途，我发现自己身在一片黑暗森林，因为那条正直的道路已经失落。",
+        "那不是普通的树林。普通树林里有风，有鸟，有路，哪怕路很窄，也总能看出一点人走过的痕迹。那片林子没有。树干像从地下伸出来的黑骨头，枝叶纠结在头顶，把天遮得只剩几块灰色。",
         "最奇怪的是，我并不记得自己怎样走进去的。像是某一刻我还在清醒地生活，下一刻就被一种沉重的睡意拖走，再睁眼时，真正的道路已经丢了。",
         "我不是小孩子，也不是没有见过危险的人。可那片森林给我的恐惧很特别。它不是有东西扑过来的恐惧，而是你突然发现，自己这许多年其实一直在偏离。你还在走路，还在说话，还在做每天该做的事，但那条直路已经不在脚下。",
         "我向前摸索，直到看见一座山。",
@@ -28,8 +28,10 @@
         "我被逼回谷底。",
         "就在这时，我看见一个人影。",
         "他像从长久的沉默里走出来，声音有些哑，脸上没有惊慌。他站在那里，不像救星，也不像鬼。他更像一个已经知道这片地方规则的人。",
-        "我对他说：救救我。不管你是活人，还是死者。",
-        "他回答我，说他已经不是活人。他说自己曾经在 Rome 的时代生活，写过 Troy 之后那个人的故事。他没有急着介绍自己，也没有安慰我。他只是看着那只狼，告诉我：你不能从这里硬走过去。",
+        "我对他说：可怜我吧。不管你是影子，还是真人。",
+        "他回答我：我现在不是人，但我曾经是人。我的父母都来自伦巴第，故乡在曼图亚。我生在 Julius 的时代，只是已经很晚；后来住在贤明的 Augustus 治下的罗马，那时人们还敬奉虚伪而说谎的神。",
+        "他说自己是诗人，曾歌唱 Anchises 那位正直的儿子怎样从特洛伊出来，在骄傲的 Ilion 被焚之后漂向命定的土地。",
+        "他没有急着安慰我，只是看着那只狼，告诉我：你不能从这里硬走过去。",
         "我问他，那我该怎么办。",
         "他说，必须走另一条路。那条路会先向下，穿过那些已经没有希望的人；然后再向上，经过那些仍在痛苦中改变的人。最后，如果我配得上，会有另一个灵魂来带我去更高的地方。",
         "我当时还不明白他的话。但我知道，如果继续留在这里，我会被那只狼一点一点逼回更深的黑暗。",
@@ -68,6 +70,38 @@
         }
       ],
       "sourceExcerpt": "Midway upon the journey of our life\n    I found myself within a forest dark,\n    For the straightforward pathway had been lost.\n\nAh me! how hard a thing it is to say\n    What was this forest savage, rough, and stern,\n    Which in the very thought renews the fear.",
+      "translationCompare": [
+        {
+          "label": "Opening",
+          "longfellow": "Midway upon the journey of our life\nI found myself within a forest dark,\nFor the straightforward pathway had been lost.",
+          "chinese": "在人生旅程的中途，\n我发现自己身在一片黑暗森林，\n因为那条正直的道路已经失落。"
+        },
+        {
+          "label": "The Fear",
+          "longfellow": "Ah me! how hard a thing it is to say\nWhat was this forest savage, rough, and stern,\nWhich in the very thought renews the fear.",
+          "chinese": "唉，要说清那片森林是多么荒蛮、崎岖、严酷，\n是多么艰难的一件事；\n只要一想起它，恐惧就重新生出。"
+        },
+        {
+          "label": "Virgil Appears",
+          "longfellow": "While I was rushing downward to the lowland,\nBefore mine eyes did one present himself,\nWho seemed from long-continued silence hoarse.",
+          "chinese": "当我正向低处奔逃时，\n有一个人影出现在我眼前；\n他仿佛因长久沉默而声音嘶哑。"
+        },
+        {
+          "label": "Dante's Cry",
+          "longfellow": "When I beheld him in the desert vast,\n\"Have pity on me,\" unto him I cried,\n\"Whiche'er thou art, or shade or real man!\"",
+          "chinese": "我在那荒凉之地看见他，\n便向他喊道：可怜我吧，\n无论你是影子，还是真人！"
+        },
+        {
+          "label": "Virgil Names His World",
+          "longfellow": "He answered me: \"Not man; man once I was,\nAnd both my parents were of Lombardy,\nAnd Mantuans by country both of them.\n\n'Sub Julio' was I born, though it was late,\nAnd lived at Rome under the good Augustus,\nDuring the time of false and lying gods.",
+          "chinese": "他回答我：我现在不是人，但我曾经是人。\n我的父母都来自伦巴第，故乡在曼图亚。\n\n我生在 Julius 的时代，只是已经很晚；\n后来住在贤明的 Augustus 治下的罗马，\n那时人们还敬奉虚伪而说谎的神。"
+        },
+        {
+          "label": "Virgil the Poet",
+          "longfellow": "A poet was I, and I sang that just\nSon of Anchises, who came forth from Troy,\nAfter that Ilion the superb was burned.",
+          "chinese": "我是诗人，曾歌唱 Anchises 那位正直的儿子，\n他从特洛伊出来，\n在骄傲的 Ilion 被焚之后。"
+        }
+      ],
       "designNotes": [
         "主线使用第一人称奇异见闻，不写成文学课讲义。",
         "人物名保留 Dante、Virgil、Beatrice 等原名；首次需要时再补中文常见译名。",

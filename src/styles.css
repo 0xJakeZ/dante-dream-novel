@@ -280,6 +280,60 @@ button {
   line-height: 1.55;
 }
 
+.compare-list {
+  display: grid;
+  gap: 18px;
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.compare-block {
+  display: grid;
+  gap: 12px;
+}
+
+.compare-block h4 {
+  margin: 0;
+  color: var(--gold);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.compare-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.compare-grid > div {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #15130f;
+}
+
+.compare-grid span {
+  display: block;
+  margin-bottom: 10px;
+  color: #b8aa95;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.compare-grid pre {
+  font-size: 18px;
+}
+
+.source-hint {
+  margin: 0;
+  color: #d6c8b2;
+  font-family: var(--font-serif);
+  font-size: 18px;
+}
+
 .notes ul {
   margin: 0;
   padding-left: 20px;
@@ -301,6 +355,10 @@ button {
   }
 
   .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .compare-grid {
     grid-template-columns: 1fr;
   }
 }
